@@ -10,8 +10,9 @@ Legende :
 
 Relation
 * Card  ---> Board
-* Player  --->  Card
 * Game ---> Board
 * Game ---> Card
 * Player ---> Game
 * Player --->Board
+* Player  --->  Card
+
