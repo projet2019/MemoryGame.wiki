@@ -1,4 +1,4 @@
-![uml version 8](https://github.com/projet2019/MemoryGame/blob/joel/UML/UML_V8.JPG)
+![uml version 8](https://github.com/projet2019/MemoryGame/blob/joel/UML/UML_V9.JPG)
 
 
 Le classe Game représente le lieu de déroulement de la partie pour les joueurs. A chaque fois qu’un joueur retourne une carte (showCard), il la conserve si paire ou la retourne.initialement les cartes sont mélangées (shuffle) et puis comparer (isOnBoard)au tour d’un joueur.La partie se termine quand un des joueurs gagne (gainScore).
@@ -9,9 +9,9 @@ Legende :
 ---> sens de lecture (gauche vers la droite)
 
 Relation
-Card  ---> Board
-Player  --->  Card
-Game ---> Board
-Game ---> Card
-Player ---> Game
-Player --->Board
+* Card  ---> Board
+* Player  --->  Card
+* Game ---> Board
+* Game ---> Card
+* Player ---> Game
+* Player --->Board
