@@ -6,7 +6,5 @@ Dans notre UML , la classe Game est la classe principale qui  comporte les joueu
 
 ainsi nous pouvons l'interpréter de la manière suivante : 
 
-Le jeu est joué par deux joueurs, qui  retournent des cartes   et qui utilisent  le plateau .
-
-au démarrage du jeu les cartes sont mélangées et placées sur le plateau.
+Le jeu est joué par deux joueurs, qui  retournent des cartes   et qui utilisent  le plateau .Au démarrage du jeu les cartes sont mélangées et placées sur le plateau.
 
