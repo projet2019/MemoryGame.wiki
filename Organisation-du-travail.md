@@ -20,7 +20,7 @@ procédé par la suite aux choix des différentes technologies.
 
 Dans cette étape , il fut très important de devoir cerner la technologie présentée
 par nos encadreurs lors des différentes séances de cours. Dans notre cas ce fût  Python car il est un langage assez accessible et reste communautaire. Par soucis, de curiosité
-Il utilise un modèle MVT (modèle, view, Presenter). Bien que complexe, il a
+Il utilise un modèle MVP (modèle, view, Presenter). Bien que complexe, il a
 fallu comprendre son fonctionnement, et s’approprier sa documentation. ce dernier nous a
 semblé plus complet grâce à certaine librairie consultable et manipulable.
 
@@ -36,6 +36,14 @@ Pour notre cas , nous l’avons utilisé pour créer notre architecture
 * Trello :  pour la planification des fonctionnalités sous forme des user stories
 
 * Pycharme : IDE
+
+# Répartition des tâches
+
+A ce niveau, chaque membre s’est vu attribué une tâche précise et éventuellement à travers
+de multiples échanges organisés durant ce temps de confinement via discord et teams .
+Pour faire une mise en commun, nous avons apporté des modifications spécifiques sur
+chaque travail. Ceci dans le but d’avoir une visibilité plus claire du projet et ainsi maîtriser
+nos états d’avancement.
 
 Malgré ces points forts qui nous ont permis de finir le projet , nous avons eu des contraintes  comme les packages qui ne fonctionnaient pas correctement , des bug techniques , beaucoup pertes de temps sur l’UML, autres éléments   qui n’étaient pas conforme à la demande   et  la gestion du timing .
 
