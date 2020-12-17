@@ -3,8 +3,8 @@
 Il était important avant tout de mieux choisir les acteurs pouvant appréhender ce projet et aussi
 bien cadrer leur motivation .
 Ceci a été un peu difficile au début car les groupes se formaient par affinité et par bloc de classe.
-Cependant nous avons été approchés un peu trop tard par un collaborateur qui souhaitait faire
-partir de l’aventure, mais ce dernier n’avait pas respecté la limite temps donner par l’encadreur.
+Cependant, nous avons été approchés un peu trop tard par un collaborateur qui souhaitait faire
+partie de l’aventure, mais ce dernier n’avait pas respecté la limite temps donner par l’encadreur.
 D’un commun accord, nous avons constitué un groupe de deux et procéder à la rédaction d’un
 cahier de charge.
 
