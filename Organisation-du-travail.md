@@ -10,16 +10,15 @@ cahier de charge.
 
 Pour sa réalisation, il était impératif de bien définir les différents assets du projet et pour cela
 nous avons procéder au peaufinage de notre jeux.
-Ainsi , il a été question pour nous de bien contextualiser le backlog pour en faire ressorti les
+Ainsi , il a été question pour nous de bien contextualiser le backlog pour en faire ressortir les
 besoins, les contraintes pour mieux atteindre ces objectifs. La définition faite, nous avons
 procédé par la suite aux choix des différentes technologies.
 
 # Choix des technologies
 
 Dans cette étape , il fut très important de devoir cerner la technologie présentée
-par nos encadreurs lors des différentes séances de cours. Dans notre cas ce fût  Python car il est un langage assez accessible et reste communautaire. Par soucis, de curiosité
-Il utilise un modèle MVP (modèle, view, Presenter). Bien que complexe, il a
-fallu comprendre son fonctionnement, et s’approprier sa documentation. ce dernier nous a
+par nos encadreurs lors des différentes séances de cours. Dans notre cas, ce fût  Python car il est un langage assez accessible et reste communautaire. Il utilise un modèle MVP (modèle, view, Presenter). Bien que complexe, il a
+fallu comprendre son fonctionnement, et s’approprier sa documentation. Ce dernier nous a
 semblé plus complet grâce à certaine librairie consultable et manipulable.
 
 Lors de ce projet , nous avons utilisé  quelques outils pour nous permettre d'interagir ensemble  ce qui nous a permis d'arriver au bout du projet.
